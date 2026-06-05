@@ -1,0 +1,11 @@
+.vs/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+*.sln
+*.suo
+*.db
+*.pch
+*.ipch
